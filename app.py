@@ -45,7 +45,7 @@ if boton_generar:
         try:
             # Configuramos la IA
             genai.configure(api_key=api_key)
-            model = genai.GenerativeModel('gemini-1.5-flash')
+            model = genai.GenerativeModel('gemini-2.5-flash')
             
             # Unimos el sistema con lo que puso el usuario
             response = model.generate_content(f"{PROMPT_SISTEMA}\n\nIdea del usuario: {user_input}")
@@ -60,7 +60,7 @@ if boton_generar:
 
 # 8. Pie de página (Requisito de estructura visual)
 st.markdown("---")
-st.caption("Desarrollado por Cielo Ferrer - Proyecto Final IA Coderhouse")
+st.caption("Desarrollado por Cielo - Proyecto Final IA Coderhouse")
 
 # Nueva sección obligatoria por consigna
 with st.expander("ℹ️ Cómo funciona DesignPrompt Pro"):
